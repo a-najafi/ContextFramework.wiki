@@ -2,9 +2,9 @@
 
 ## Data Types:
 
-# FCF_Context: Entity in ECS each Context is unique and holds data as a map of Components
+**FCF_Context**: Entity in ECS each Context is unique and holds data as a map of Components
 
-# FCF_Component: each component type either holds mutable or imutable data for the context they are stored in components can be used as flags for checking 
+**FCF_Component**: each component type either holds mutable or imutable data for the context they are stored in components can be used as flags for checking 
 
 
 Functionality:
